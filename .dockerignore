@@ -1,0 +1,13 @@
+.git
+.github
+.env*
+**/__pycache__
+**/*.pyc
+.venv
+.pytest_cache
+.DS_Store
+docs
+monitoring
+*.zip
+node_modules
+preuves

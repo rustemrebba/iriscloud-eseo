@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "prometheus_target": {
+    "health": "up",
+    "scrape_url": "http://api:8000/metrics"
+  },
+  "prometheus_values": {
+    "up": 1.0,
+    "traffic_req_per_s": 1.672818517373675,
+    "errors_req_per_s": 0.3454733894576068,
+    "latency_p95_s": 0.01199999999999997
+  },
+  "grafana_values": {
+    "up": 1.0,
+    "traffic_req_per_s": 1.672818517373675,
+    "errors_req_per_s": 0.3454733894576068,
+    "latency_p95_s": 0.01199999999999997
+  },
+  "dashboard": "IrisCloud | Observabilité API",
+  "panels": [
+    "Trafic métier",
+    "Erreurs HTTP 4xx / 5xx",
+    "Latence p95"
+  ]
+}

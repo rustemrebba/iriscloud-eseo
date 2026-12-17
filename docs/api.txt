@@ -1,0 +1,7 @@
+GET /stats?species=setosa
+{"species":"setosa","count":50,"averages_cm":{"sepal_length":5.006,"sepal_width":3.428,"petal_length":1.462,"petal_width":0.246}}
+HTTP 200
+
+GET /flowers?species=inconnue
+{"detail":[{"type":"literal_error","loc":["query","species"],"msg":"Input should be 'setosa', 'versicolor' or 'virginica'","input":"inconnue","ctx":{"expected":"'setosa', 'versicolor' or 'virginica'"}}]}
+HTTP 422
